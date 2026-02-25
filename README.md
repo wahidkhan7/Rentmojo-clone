@@ -8,6 +8,7 @@ This project is built by CodeBeaters (3 team members).
 1.	Md Wahid Khan.
 2.	Niranjan Kumar.
 3.	Deepak Kant Singh.
+4.	Debapriya Laguri.
 
 
 ## Tech Stack:
